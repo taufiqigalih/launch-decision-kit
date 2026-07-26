@@ -31,3 +31,5 @@ reviewed. See [`CONTRIBUTING.md`](../CONTRIBUTING.md).
 |---|---|---|
 | [`scenario-0001-scope-cut-under-deadline`](./scenario-0001-scope-cut-under-deadline/prompt.md) | Technical production — cross-discipline scope call | LDR |
 | [`scenario-0002-hotfix-vs-scheduled-patch`](./scenario-0002-hotfix-vs-scheduled-patch/prompt.md) | Release management — live-service response under a testing-window trade-off | LDR |
+| [`scenario-0003-marketing-date-vs-readiness`](./scenario-0003-marketing-date-vs-readiness/prompt.md) | Launch management — fixed date vs. a hardware-specific readiness signal | LDR |
+| [`scenario-0004-launch-window-scaling-brief`](./scenario-0004-launch-window-scaling-brief/prompt.md) | Incident command — reporting mid-response, before the outcome is known | Leadership brief |

@@ -15,3 +15,5 @@ platform, date, or internal detail that could identify the engagement.
 |---|---|---|
 | [`ldr-0001-regional-payment-cutover.md`](./ldr-0001-regional-payment-cutover.md) | Synthetic | Shipping a risky path dark, behind a flag, with the recovery trigger named up front |
 | [`ldr-0002-certification-window-slip.md`](./ldr-0002-certification-window-slip.md) | Synthetic | Submitting for certification against a fixed window without a pending fix — a launch-manager-flavored call, not a release-manager one |
+| [`ldr-0003-aaa-launch-mitigation.md`](./ldr-0003-aaa-launch-mitigation.md) | Professional experience — anonymized | Coordinating a mitigation during a live AAA launch when a direct fix wasn't immediately available |
+| [`ldr-0004-infra-scaling-incident.md`](./ldr-0004-infra-scaling-incident.md) | Synthetic | Scaling infrastructure mid-launch in parallel with, not blocked on, root-cause investigation |

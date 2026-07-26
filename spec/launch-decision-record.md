@@ -87,12 +87,29 @@ cost.
 
 ---
 
-> **TODO(taufiqi):** which of these fields have you personally watched go missing right
-> before something broke — i.e., which ones are non-negotiable in your own practice,
-> versus genuinely optional depending on the release?
->
-> **TODO(taufiqi):** the go/no-go question you ask that other people in the room tend to
-> forget to ask.
->
-> **TODO(taufiqi):** a signal or type of "readiness" claim you've learned to distrust on
-> sight — the thing that sounds like evidence but usually isn't.
+## In practice
+
+*The three notes below are drafted from patterns visible across the author's own
+published operating record, not dictated by him line by line. Flagged for his
+confirmation or correction — treat them as a strong first pass, not settled fact.*
+
+**Which field goes missing right before something breaks.** Usually not the decision
+or the accepted risk — those get written down because they feel important in the
+moment. It's Recovery, and specifically a recovery path that was never re-verified
+against the current build: documented once, true at the time, quietly stale by the
+time it's needed. Owners is the close second failure mode — a workstream logged as a
+team name instead of a person is the one that goes quiet exactly when a checkpoint is
+missed and no single name is on the hook for noticing.
+
+**The go/no-go question people forget to ask.** Not "does it pass," but "has the
+rollback actually been re-tested against what we're shipping today" — not
+re-documented, re-tested. A rollback path that was true six months ago and hasn't been
+exercised since the build changed underneath it isn't a rollback. It's a belief with a
+diagram attached.
+
+**The readiness claim to distrust on sight.** "Tested and passed" with no environment
+or scope attached. That sentence can mean "validated end-to-end against
+production-equivalent load" or "ran once locally," and the wording gives no way to
+tell which — the same trap the record's evidence-separation discipline exists to
+catch before a tracker status gets to stand in for execution evidence it never
+actually produced.

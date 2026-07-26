@@ -14,3 +14,4 @@ platform, date, or internal detail that could identify the engagement.
 | Record | Provenance | What it shows |
 |---|---|---|
 | [`ldr-0001-regional-payment-cutover.md`](./ldr-0001-regional-payment-cutover.md) | Synthetic | Shipping a risky path dark, behind a flag, with the recovery trigger named up front |
+| [`ldr-0002-certification-window-slip.md`](./ldr-0002-certification-window-slip.md) | Synthetic | Submitting for certification against a fixed window without a pending fix — a launch-manager-flavored call, not a release-manager one |

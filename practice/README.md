@@ -30,3 +30,4 @@ reviewed. See [`CONTRIBUTING.md`](../CONTRIBUTING.md).
 | Scenario | Flavor | Format |
 |---|---|---|
 | [`scenario-0001-scope-cut-under-deadline`](./scenario-0001-scope-cut-under-deadline/prompt.md) | Technical production — cross-discipline scope call | LDR |
+| [`scenario-0002-hotfix-vs-scheduled-patch`](./scenario-0002-hotfix-vs-scheduled-patch/prompt.md) | Release management — live-service response under a testing-window trade-off | LDR |

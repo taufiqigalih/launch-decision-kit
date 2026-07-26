@@ -15,7 +15,9 @@ const CONTENT_BASE = IS_LOCAL ? '..' : RAW_BASE;
 function githubBlobUrl(path) { return BLOB_BASE + path; }
 
 async function fetchMd(path) {
-  const res = await fetch(`${CONTENT_BASE}/${path}`);
+  // no-store: this site's whole premise is that it never drifts from the repo's
+  // real files. A cached fetch would silently defeat that after any edit.
+  const res = await fetch(`${CONTENT_BASE}/${path}`, { cache: 'no-store' });
   if (!res.ok) throw new Error(`Couldn't load ${path} (${res.status})`);
   return res.text();
 }
@@ -394,3 +396,17 @@ async function route() {
 
 window.addEventListener('hashchange', route);
 window.addEventListener('DOMContentLoaded', route);
+
+/* Delegated click handling for in-app route links, instead of relying only on
+   the browser's native "clicking a # link updates the hash" behavior. Handles
+   the common SPA edge case where a link points at the route already showing
+   (no hashchange fires) by forcing a re-render, and is more robust inside
+   embedded/preview contexts where native anchor semantics can be unreliable. */
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('a[href^="#/"]');
+  if (!a) return;
+  e.preventDefault();
+  const href = a.getAttribute('href');
+  if (href === location.hash) { route(); return; }
+  location.hash = href;
+});

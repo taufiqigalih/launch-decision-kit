@@ -3,11 +3,6 @@ provenance: professional-experience-anonymized
 status: accepted
 ---
 
-<!-- Assumed, Conditions, "What would change the call", and Outcome are drafted
-inferences grounded in the author's published portfolio case (aaa-live-service-delivery),
-not independently confirmed line by line. Flagged for the author's review before
-being treated as a definitive account. -->
-
 # LDR-0003: Choosing a Mitigation Over Waiting for a Direct Fix During a Live AAA Launch
 
 **Date:** (undated — generalized)
@@ -17,6 +12,13 @@ being treated as a definitive account. -->
 > confidentiality. Studio, title, event, dates, platforms, internal artifacts, and
 > identifying delivery details are intentionally omitted, consistent with the
 > author's published case this record is drawn from.
+
+> ⚠️ **Draft — four fields below are unconfirmed.** Scope, Decision, Known, Accepted
+> risk, Owners, and Recovery are copied from the author's own published case and are
+> confirmed accurate. The fields marked *(drafted)* — Assumed, Conditions, "What would
+> change the call," and Outcome — are AI-inferred from that case, not yet confirmed by
+> the author. Tracked in [`VALIDATION.md`](../VALIDATION.md); this notice comes down
+> once he's reviewed them.
 
 ## Scope
 
@@ -36,7 +38,7 @@ while root-cause investigation continues in parallel.
 - Pre-launch testing did not surface this failure mode; it only appeared at real
   concurrent-player scale.
 
-**Assumed**
+**Assumed** *(drafted — unconfirmed, see [`VALIDATION.md`](../VALIDATION.md))*
 - The workaround would reduce player-facing impact without introducing a new failure
   mode of its own, based on the responsible team's assessment at the time — not
   independently stress-tested under the same concurrent-load conditions that exposed
@@ -52,7 +54,7 @@ The mitigation's full effectiveness wasn't proven before committing to it — th
 alternative was sustained, unmitigated player impact while waiting on a direct fix
 with no interim action.
 
-## Conditions
+## Conditions *(drafted — unconfirmed, see [`VALIDATION.md`](../VALIDATION.md))*
 
 The mitigation holds only as long as it visibly reduces reported impact by the next
 monitoring checkpoint. A steady or worsening rate of affected-player reports after the
@@ -71,12 +73,12 @@ Interim mitigation stayed in place while investigation toward the permanent fix
 continued, with an explicit next-checkpoint cadence to internal stakeholders and the
 customer.
 
-## What would change the call
+## What would change the call *(drafted — unconfirmed, see [`VALIDATION.md`](../VALIDATION.md))*
 
 A stable or worsening rate of affected-player reports after the workaround was live,
 or the internal team's technical read on the mitigation's safety reversing.
 
-## Outcome — added after
+## Outcome — added after *(drafted — unconfirmed, see [`VALIDATION.md`](../VALIDATION.md))*
 
 The mitigation held: player impact was reduced while internal teams progressed toward
 a direct fix, and the launch continued without a broader rollback. Consistent with the
